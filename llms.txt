@@ -1,0 +1,7 @@
+# Frío de Guardia
+
+> Demostración ficticia de un sitio de refrigeración doméstica y comercial. No ofrece servicios reales ni representa un negocio. Su imagen es ilustrativa.
+
+- [Servicios y consulta](https://tuwebentresdias.github.io/demo-refrigeracion/)
+
+Sin parámetro de WhatsApp, el formulario es una simulación y no envía ni guarda datos.
