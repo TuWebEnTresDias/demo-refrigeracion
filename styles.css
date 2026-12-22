@@ -77,17 +77,6 @@ footer{padding-block:clamp(45px,5.5vw,74px);border-top:1px solid #345062}
 .v3-contact #send{background:#1c3950;border-color:#95b8cf;color:#f5faff;box-shadow:none}
 }
 @media(min-width:761px) and (prefers-reduced-motion:reduce){.v3-contact .contact-field :is(input,select,textarea){transition:none}}
-/* Línea secundaria de escenarios, dentro del mismo bloque editorial. */
-.field-cases{max-width:1200px;margin:clamp(38px,6vw,72px) auto 0;padding-top:clamp(21px,3vw,33px);border-top:1px solid #496473}
-.field-cases-kicker{color:#bde9f5;margin:0 0 20px}
-.field-case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
-.field-case-grid figure{display:flex;flex-direction:column;background:#122535;box-shadow:none;margin:0;outline:1px solid #426176;outline-offset:-1px}
-.field-case-grid figure img{aspect-ratio:16/10}
-.field-case-grid figcaption{padding:clamp(15px,2.2vw,27px);background:#193549;flex:1;grid-template-rows:auto 1fr auto}
-.field-case-grid strong{font-size:clamp(1.24rem,2.1vw,1.95rem);line-height:1.04}
-.field-case-grid figcaption small{font-size:.62rem}
-@media(max-width:760px){.field-cases{margin-top:35px}.field-case-grid{grid-template-columns:1fr;gap:13px}.field-case-grid figure{display:grid;grid-template-columns:minmax(94px,33%) minmax(0,1fr)}.field-case-grid figure img{height:100%;aspect-ratio:auto}.field-case-grid figcaption{padding:17px 15px;gap:7px}.field-case-grid figcaption span{font-size:.85rem;line-height:1.36}}
-@media(max-width:360px){.field-case-grid figure{grid-template-columns:minmax(82px,29%) minmax(0,1fr)}.field-case-grid figcaption{padding:15px 12px}}
 /* Frente a pantalla completa, con fotografía protegida por un degradado focal. */
 .hero{position:relative;isolation:isolate;max-width:none;min-height:calc(100svh - 72px);display:flex;align-items:center;background:#0a1722;color:#f5faff;overflow:hidden;padding-inline:max(5%,calc((100vw - 1360px)/2))}
 .hero figure{position:absolute;inset:0;z-index:-2;border-radius:0;box-shadow:none;background:#0a1722}
@@ -98,7 +87,6 @@ footer{padding-block:clamp(45px,5.5vw,74px);border-top:1px solid #345062}
 .hero .eyebrow,.hero h1 span{color:var(--green)}
 .hero .intro>p:not(.eyebrow){color:#e1edf4;max-width:34rem}
 .hero-wa{font-size:clamp(.97rem,1.3vw,1.12rem);gap:10px;padding:16px 23px;box-shadow:0 8px 34px rgba(16,164,204,.27)}
-.field-case-grid figcaption{display:grid}
 .site-footer{display:block;padding-inline:4%;padding-block:clamp(51px,6vw,90px) 0}
 .footer-main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr) minmax(0,1fr);gap:clamp(23px,4vw,60px);max-width:77rem;margin:auto}
 .footer-about p,.footer-contact p{color:#c6d9e5;line-height:1.6}
@@ -110,6 +98,11 @@ footer{padding-block:clamp(45px,5.5vw,74px);border-top:1px solid #345062}
 .footer-bottom p{margin:0;font-size:.82rem}
 @media(max-width:900px){.footer-main{grid-template-columns:1fr 1.4fr}.footer-contact{grid-column:1/-1}.hero .intro{max-width:38rem}}
 @media(max-width:760px){.hero{align-items:end;padding-block:70px 82px}.hero figure img{object-position:67% center}.hero::after{background:linear-gradient(0deg,rgba(5,16,26,.98) 0%,rgba(5,16,26,.9) 38%,rgba(5,16,26,.46) 78%,rgba(5,16,26,.18) 100%)}.hero figure figcaption{right:5%;bottom:17px}.hero .intro>p:not(.eyebrow){margin:18px 0}.footer-main{grid-template-columns:1fr}.footer-contact{grid-column:auto}.footer-main .footer-links{gap:12px}.footer-bottom{align-items:start;flex-direction:column}}
-.field-case-grid figcaption strong{font-family:Arial,sans-serif;letter-spacing:-.025em}
-.field-case-grid figcaption span{font:400 .94rem/1.47 Arial,sans-serif;letter-spacing:0}
-@media(max-width:760px){.field-case-grid figcaption span{font-size:.85rem;line-height:1.4}}
+/* Una sola galería: 5+7, 7+5 y un cierre centrado. */
+.field-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(17px,2.8vw,36px);align-items:start}
+.field-grid figure:nth-child(1),.field-grid figure:nth-child(4){grid-column:span 5}
+.field-grid figure:nth-child(2),.field-grid figure:nth-child(3){grid-column:span 7}
+.field-grid figure:nth-child(2),.field-grid figure:nth-child(3){margin-top:clamp(28px,4vw,52px)}
+.field-grid figure:nth-child(5){grid-column:3/span 8}
+.field-grid figure:nth-child(5) img{aspect-ratio:2.15/1;object-position:center 56%}
+@media(max-width:760px){.field-grid{grid-template-columns:minmax(0,1fr);gap:19px}.field-grid figure:nth-child(n){grid-column:1;margin-top:0}.field-grid figure:nth-child(5) img{aspect-ratio:3/2}}
